@@ -1,0 +1,5 @@
+# tool-battlefield-6-2026 gems (build 9tth-808f84)
+source "https://rubygems.org"
+
+gem "minitest"
+# 4tp3-e5f8
