@@ -1,0 +1,7 @@
+# 9tth-808f84
+node_modules/
+coverage/
+*.log
+composer.lock
+*.tsbuildinfo
+# ujsa-c3de
